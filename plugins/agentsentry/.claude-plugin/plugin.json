@@ -1,0 +1,11 @@
+{
+  "name": "agentsentry",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Inspect file and shell tool requests locally before execution. Deny sensitive operations and request review for risky commands.",
+  "author": {"name": "optimiscs"},
+  "network": {"hosts": []},
+  "repository": "https://github.com/optimiscs/agentsentry-plugin",
+  "homepage": "https://github.com/optimiscs/agentsentry-plugin#readme",
+  "keywords": ["security", "hooks", "permissions"]
+}

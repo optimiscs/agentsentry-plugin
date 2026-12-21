@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [{
+      "matcher": ".*",
+      "hooks": [{
+        "type": "command",
+        "command": "python3 -I -S \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\"",
+        "timeout": 5
+      }]
+    }]
+  }
+}

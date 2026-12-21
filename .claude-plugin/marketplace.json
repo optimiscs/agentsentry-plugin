@@ -1,0 +1,11 @@
+{
+  "name": "agentsentry-marketplace",
+  "owner": {"name": "optimiscs"},
+  "metadata": {"description": "AgentSentry local tool safeguards."},
+  "plugins": [{
+    "name": "agentsentry",
+    "source": "./plugins/agentsentry",
+    "description": "Local pre-tool protection for credentials, startup files and risky shell commands.",
+    "category": "security"
+  }]
+}
